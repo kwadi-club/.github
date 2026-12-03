@@ -1,0 +1,41 @@
+name: Техническая задача
+description: Описать самостоятельную техническую работу.
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: Сначала проверьте существующие задачи. Не публикуйте персональные данные, секреты и закрытые сведения.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Цель
+      description: Зачем нужна работа и какой результат ожидается?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Область изменений
+      description: Что необходимо изменить и какие ограничения сохранить?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Критерии готовности
+      description: По каким проверяемым признакам работа завершена?
+      placeholder: |
+        - [ ] Проверяемый результат
+    validations:
+      required: true
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Требования (BR/UC)
+      description: ID затронутых бизнес-правил и сценариев, если применимо. Ссылки только при допустимой видимости.
+      placeholder: BR-NNN, UC-NNN
+  - type: textarea
+    id: context
+    attributes:
+      label: Дополнительный контекст
+      description: Известные риски, открытые вопросы и доступные ссылки.
